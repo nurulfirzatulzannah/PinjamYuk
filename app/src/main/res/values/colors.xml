@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet Burgundy Cream -->
+    <color name="navy">#641E32</color>
+    <color name="blue">#842D45</color>
+    <color name="yellow">#B76E79</color>
+    <color name="background">#F8F0E9</color>
+    <color name="white">#FFFCFA</color>
+    <color name="black">#3D2930</color>
+    <color name="gray">#89777A</color>
+    <color name="red">#A63D50</color>
+    <color name="green">#71866B</color>
+
+    <!-- Turunan palet -->
+    <color name="text_secondary">#806B70</color>
+    <color name="stroke">#E7D5D8</color>
+    <color name="outline">#BFA4AA</color>
+    <color name="nav_indicator">#EAD5DA</color>
+
+    <!-- Badge status -->
+    <color name="badge_borrowed_bg">#F1E0D5</color>
+    <color name="badge_borrowed_text">#7A3B35</color>
+    <color name="badge_returned_bg">#DDE6DA</color>
+    <color name="badge_returned_text">#44583F</color>
+    <color name="badge_late_bg">#F4D9DF</color>
+    <color name="badge_late_text">#922D46</color>
+    <color name="burgundy_dark">#4B1428</color>
+    <color name="header_text">#FFFCFA</color>
+</resources>

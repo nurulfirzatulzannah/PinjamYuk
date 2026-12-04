@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#E8B7C3</color>
+    <color name="blue">#B76E79</color>
+    <color name="yellow">#D9A0AA</color>
+
+    <color name="background">#1B1217</color>
+    <color name="white">#291C23</color>
+    <color name="black">#FFF1F4</color>
+    <color name="gray">#B9A5AC</color>
+
+    <color name="red">#F08A9B</color>
+    <color name="green">#A1B89A</color>
+    <color name="text_secondary">#C3ADB5</color>
+
+    <color name="stroke">#49333D</color>
+    <color name="outline">#846875</color>
+    <color name="nav_indicator">#553541</color>
+
+    <color name="badge_borrowed_bg">#49323A</color>
+    <color name="badge_borrowed_text">#F2C2CD</color>
+
+    <color name="badge_returned_bg">#304337</color>
+    <color name="badge_returned_text">#C2D8BA</color>
+
+    <color name="badge_late_bg">#542D3A</color>
+    <color name="badge_late_text">#FFB4C2</color>
+
+    <color name="burgundy_dark">#4B1428</color>
+    <color name="header_text">#FFF1F4</color>
+</resources>

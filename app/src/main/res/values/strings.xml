@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">PinjamYuk</string>
+    <string name="app_tagline">Pinjam barang jadi lebih mudah!</string>
+    <string name="default_user_name">Pengguna</string>
+    <string name="zero">0</string>
+    <string name="value_empty">-</string>
+
+    <!-- Aksi umum -->
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_logout">Keluar</string>
+    <string name="action_yes_logout">Ya, Keluar</string>
+
+    <!-- Navigasi -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_list">Daftar</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Login -->
+    <string name="login_welcome">Selamat Datang!</string>
+    <string name="login_subtitle">Silakan masuk ke akun Anda</string>
+    <string name="hint_email">Alamat Email</string>
+    <string name="hint_password">Kata Sandi</string>
+    <string name="btn_login">Masuk</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="login_register">Daftar</string>
+
+    <!-- Registrasi -->
+    <string name="register_title">Buat Akun Baru</string>
+    <string name="register_subtitle">Isi data berikut untuk mulai menggunakan PinjamYuk.</string>
+    <string name="hint_full_name">Nama Lengkap</string>
+    <string name="hint_confirm_password">Konfirmasi Kata Sandi</string>
+    <string name="btn_register">Daftar</string>
+    <string name="register_has_account">Sudah punya akun?</string>
+    <string name="register_login">Masuk</string>
+    <string name="register_success">Registrasi berhasil! Selamat datang, %1$s</string>
+    <string name="register_profile_failed">Akun berhasil dibuat, tetapi profil belum tersimpan di server.</string>
+
+    <!-- Beranda -->
+    <string name="home_greeting">Halo, %1$s! 👋</string>
+    <string name="home_subtitle">Kelola peminjaman barangmu dengan mudah.</string>
+    <string name="home_summary">Ringkasan Peminjaman</string>
+    <string name="stat_total">Total Peminjaman</string>
+    <string name="stat_borrowed">Sedang Dipinjam</string>
+    <string name="stat_returned">Sudah Kembali</string>
+    <string name="stat_late">Terlambat</string>
+    <string name="btn_add_borrowing">Tambah Peminjaman</string>
+    <string name="home_recent">Peminjaman Terbaru</string>
+    <string name="home_see_all">Lihat Semua</string>
+    <string name="home_empty_title">Belum ada peminjaman</string>
+    <string name="home_empty_message">Catat barang yang kamu pinjamkan agar tidak lupa menagihnya.</string>
+    <string name="btn_add_first">Tambah Peminjaman Pertama</string>
+
+    <!-- Daftar -->
+    <string name="list_title">Daftar Peminjaman</string>
+    <string name="search_hint">Cari nama barang atau peminjam</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_borrowed">Dipinjam</string>
+    <string name="filter_returned">Dikembalikan</string>
+    <string name="filter_late">Terlambat</string>
+    <string name="list_empty_title">Belum ada data peminjaman</string>
+    <string name="list_empty_message">Ketuk tombol + untuk menambah peminjaman baru.</string>
+    <string name="list_not_found_title">Data tidak ditemukan</string>
+    <string name="list_not_found_message">Coba kata kunci atau filter status yang lain.</string>
+    <string name="item_borrower">Dipinjam oleh %1$s</string>
+    <string name="item_date_range">%1$s – %2$s</string>
+    <string name="cd_item_photo">Foto barang</string>
+
+    <!-- Form -->
+    <string name="form_add_title">Tambah Peminjaman</string>
+    <string name="form_edit_title">Edit Peminjaman</string>
+    <string name="form_pick_date">Pilih tanggal</string>
+    <string name="hint_item_name">Nama Barang</string>
+    <string name="hint_borrower">Nama Peminjam</string>
+    <string name="hint_phone">Nomor Telepon</string>
+    <string name="hint_date_borrowed">Tanggal Pinjam</string>
+    <string name="hint_date_return">Tanggal Pengembalian</string>
+    <string name="hint_status">Status</string>
+    <string name="hint_notes">Keterangan (opsional)</string>
+    <string name="form_photo_label">Foto Barang (opsional)</string>
+    <string name="btn_pick_photo">Pilih Foto</string>
+    <string name="btn_remove_photo">Hapus Foto</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Detail Peminjaman</string>
+    <string name="label_notes">Keterangan</string>
+    <string name="btn_mark_returned">Tandai Sudah Dikembalikan</string>
+    <string name="btn_edit">Edit</string>
+    <string name="delete_title">Hapus peminjaman?</string>
+    <string name="delete_message">Data \"%1$s\" akan dihapus permanen dan tidak dapat dikembalikan.</string>
+
+    <!-- Profil -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_no_email">Email tidak tersedia</string>
+    <string name="profile_footer">PinjamYuk · Aplikasi pengelolaan peminjaman barang pribadi</string>
+    <string name="logout_title">Keluar dari akun?</string>
+    <string name="logout_message">Kamu perlu masuk lagi untuk melihat data peminjaman.</string>
+
+    <!-- Pesan -->
+    <string name="msg_saved">Data berhasil disimpan</string>
+    <string name="msg_saved_offline">Tersimpan di perangkat dan akan disinkronkan saat online.</string>
+    <string name="msg_deleted">Data berhasil dihapus</string>
+    <string name="msg_deleted_offline">Dihapus di perangkat dan akan disinkronkan saat online.</string>
+    <string name="msg_marked_returned">Status diubah menjadi Dikembalikan</string>
+
+    <!-- Error validasi -->
+    <string name="err_field_required">%1$s wajib diisi</string>
+    <string name="err_email_required">Email wajib diisi</string>
+    <string name="err_invalid_email">Format email tidak valid</string>
+    <string name="err_password_required">Kata sandi wajib diisi</string>
+    <string name="err_password_min">Kata sandi minimal 6 karakter</string>
+    <string name="err_confirm_required">Konfirmasi kata sandi wajib diisi</string>
+    <string name="err_password_mismatch">Konfirmasi kata sandi tidak sama</string>
+    <string name="err_name_required">Nama lengkap wajib diisi (minimal 2 karakter)</string>
+    <string name="err_phone_invalid">Nomor telepon harus 8–15 digit angka</string>
+    <string name="err_return_before_borrow">Tanggal pengembalian tidak boleh sebelum tanggal pinjam</string>
+
+    <!-- Error sistem -->
+    <string name="err_generic">Terjadi kesalahan. Silakan coba lagi.</string>
+    <string name="err_network">Tidak ada koneksi internet. Periksa jaringan Anda lalu coba lagi.</string>
+    <string name="err_wrong_credentials">Email atau kata sandi salah.</string>
+    <string name="err_email_in_use">Email ini sudah terdaftar. Silakan masuk atau gunakan email lain.</string>
+    <string name="err_weak_password">Kata sandi terlalu lemah. Gunakan minimal 6 karakter.</string>
+    <string name="err_too_many_requests">Terlalu banyak percobaan. Tunggu beberapa saat lalu coba lagi.</string>
+    <string name="err_permission_denied">Akses ke data ditolak. Pastikan aturan keamanan Firestore sudah dipublikasikan.</string>
+    <string name="err_session_expired">Sesi login berakhir. Silakan masuk kembali.</string>
+    <string name="err_data_not_found">Data tidak ditemukan atau sudah dihapus.</string>
+    <string name="err_photo_failed">Foto tidak dapat dimuat. Coba pilih foto lain.</string>
+</resources>

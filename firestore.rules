@@ -1,0 +1,36 @@
+rules_version = '2';
+
+// Aturan keamanan Cloud Firestore untuk PinjamYuk.
+// Tempel di: Firebase Console > Firestore Database > Rules > Publish
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Profil pengguna: hanya pemilik akun yang boleh membaca/menulis.
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Data peminjaman: setiap dokumen punya userId pemilik.
+    match /peminjaman/{docId} {
+      allow read: if request.auth != null
+                  && (resource == null || resource.data.userId == request.auth.uid);
+
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.namaBarang is string
+                    && request.resource.data.namaBarang.size() > 0;
+
+      allow update: if request.auth != null
+                    && resource.data.userId == request.auth.uid
+                    && request.resource.data.userId == request.auth.uid;
+
+      allow delete: if request.auth != null
+                    && resource.data.userId == request.auth.uid;
+    }
+
+    // Selain itu ditolak.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
